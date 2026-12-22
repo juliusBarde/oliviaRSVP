@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { eventConfig } from '../config/event'
+import { resolvePublicAssetUrl } from '../utils/assets'
 import { formatDate } from '../utils/formatDate'
 
 export function Hero() {
@@ -24,7 +25,7 @@ export function Hero() {
       <div className="mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
         {photoUrl ? (
           <img
-            src={photoUrl}
+            src={resolvePublicAssetUrl(photoUrl, import.meta.env.BASE_URL)}
             alt={childName}
             className="aspect-[6/5] w-full rounded-[10px] object-cover"
           />

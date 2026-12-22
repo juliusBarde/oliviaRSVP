@@ -27,4 +27,4 @@ export const eventConfig: EventConfig = {
   },
 }
 
-export const eventTitle = `${eventConfig.childName}’s ${eventConfig.eventName}`
+export const eventTitle = `${eventConfig.childName}'s ${eventConfig.eventName}`

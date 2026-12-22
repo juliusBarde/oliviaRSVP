@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints (usually http://localhost:5173).
+Open the URL Vite prints, including the `/oliviaRSVP/` path.
 
 | Command           | Purpose                                   |
 | ----------------- | ----------------------------------------- |
@@ -105,4 +105,12 @@ to be private or tied to individual guests.
 
 ## Deploying
 
-Run `npm run build` and upload `dist/` to any static host.
+GitHub Actions builds and publishes `dist/` to GitHub Pages on pushes to `main`.
+The Vite base path is `/oliviaRSVP/`; update it in `vite.config.ts` if the
+repository name or hosting path changes.
+
+In the repository settings, set **Pages → Build and deployment → Source** to
+**GitHub Actions**. Under **Secrets and variables → Actions**, add repository
+secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`. Use the
+same project URL and publishable key as the local configuration. These values
+are included in the public website despite being stored as Actions secrets.

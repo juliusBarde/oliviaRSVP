@@ -11,5 +11,6 @@ const eventMetadata: Plugin = {
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/oliviaRSVP/',
   plugins: [react(), tailwindcss(), eventMetadata],
 })
