@@ -103,6 +103,42 @@ party size to 1–5; keep that constraint aligned with `maxGuests` in the event
 configuration. Add authentication and redesign the policies if responses need
 to be private or tied to individual guests.
 
+### Family dashboard
+
+The small **Family dashboard** link in the footer opens an email-and-password
+sign-in and an attendee summary. Sign out when finished, especially on a shared
+device. Closing the dashboard alone does not sign you out.
+
+The dashboard requires an approved Supabase Auth account, but **the underlying
+guest list and RSVPs are still public and editable by anyone**, as described
+above. Dashboard authentication does not make the existing shared-link RSVP
+data private.
+
+To set up one administrator:
+
+1. In Supabase **Authentication → Users**, add a user with your email and a
+   new strong password and confirm the email. Do not put the password in the
+   source code, environment variables, or chat. Copy the user's UUID.
+2. In the SQL Editor, run [`supabase/dashboard.sql`](supabase/dashboard.sql).
+   It preserves the existing tables, responses, and anonymous policies.
+3. In the SQL Editor, run the following statement with the copied UUID substituted
+   for `ADMIN_USER_UUID`:
+
+   ```sql
+   insert into public.dashboard_admins (user_id)
+   values ('ADMIN_USER_UUID')
+   on conflict (user_id) do nothing;
+   ```
+
+4. Open the dashboard and sign in with that account. Only IDs explicitly
+   listed in `dashboard_admins` can use the dashboard function; other Supabase
+   users are denied. Disable public sign-ups in Supabase Auth if they are not
+   needed. To revoke access, delete the administrator's row in
+   `dashboard_admins` or delete the Auth user.
+
+The displayed response date is when the RSVP was first created, not when it was
+last edited. An accepted party size includes the invited guest.
+
 ## Deploying
 
 GitHub Actions builds and publishes `dist/` to GitHub Pages on pushes to `main`.
