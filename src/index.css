@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #faf9f7;
+  --color-card: #ffffff;
+  --color-ink: #252525;
+  /* Slightly darker than #777 to meet WCAG AA contrast on the paper background. */
+  --color-muted: #6f6f6f;
+  --color-line: #e7e5e1;
+  /* Form control borders need more contrast than decorative borders. */
+  --color-field: #8c8983;
+  --color-error: #9f2f24;
+
+  --font-serif: 'Cormorant Garamond Variable', Georgia, serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-[1180px] px-5 md:px-10;
+}
+
+@utility eyebrow {
+  @apply text-xs font-medium tracking-[0.22em] text-muted uppercase;
+}
+
+@utility section-title {
+  @apply font-serif text-5xl leading-none font-medium tracking-tight text-balance md:text-6xl;
+}
+
+@utility button-primary {
+  @apply inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-lg border border-ink bg-ink px-8 text-center text-sm font-medium tracking-wide text-white hover:bg-[#444] motion-safe:transition-colors md:w-auto;
+}
+
+@utility field {
+  @apply min-h-12 w-full rounded-lg border border-field bg-card px-4 py-3 text-base hover:border-ink motion-safe:transition-colors;
+}
