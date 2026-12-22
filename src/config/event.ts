@@ -14,7 +14,7 @@ export const eventConfig: EventConfig = {
     name: 'Archdiocesan Shrine of St. Francis of Assisi',
     address: 'Address to be confirmed',
     coordinates: { latitude: 10.2086835, longitude: 123.7585002 },
-    googleMapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12966.140542846313!2d123.7400461154713!3d10.208682981619395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9784e6d04b1df%3A0xb331f66ddf9ccff5!2sArchdiocesan%20Shrine%20of%20St.%20Francis%20of%20Assisi!5e1!3m2!1sen!2sph!4v1797908337068!5m2!1sen!2sph',
+    googleMapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57605.10702481058!2d123.73678584115083!3d10.24741817537051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a9784e6d04b1df%3A0xb331f66ddf9ccff5!2sArchdiocesan%20Shrine%20of%20St.%20Francis%20of%20Assisi!5e0!3m2!1sen!2sph!4v1797927628810!5m2!1sen!2sph',
     googleMapsUrl: '',
   },
 
