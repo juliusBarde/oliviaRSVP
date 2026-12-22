@@ -4,3 +4,18 @@ export function resolvePublicAssetUrl(url: string, base: string): string {
   }
   return url
 }
+
+export function createImagePreload(url: string, base: string) {
+  if (!url) return []
+
+  return [{
+    tag: 'link',
+    injectTo: 'head-prepend' as const,
+    attrs: {
+      rel: 'preload',
+      as: 'image',
+      href: resolvePublicAssetUrl(url, base),
+      fetchpriority: 'high',
+    },
+  }]
+}

@@ -64,8 +64,21 @@
     }
   }
 
+  @keyframes gentle-photo-entrance {
+    from {
+      transform: translateY(10px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
   .hero-entrance {
     animation: gentle-entrance 650ms ease-out both;
+  }
+
+  .hero-photo-entrance {
+    animation: gentle-photo-entrance 650ms ease-out both;
   }
 
   [data-scroll-reveal] {

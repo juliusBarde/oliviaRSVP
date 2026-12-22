@@ -22,12 +22,14 @@ export function Hero() {
         </h1>
       </div>
 
-      <div className="hero-entrance mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
+      <div className="hero-photo-entrance mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
         {photoUrl ? (
           <div className="mx-auto w-full max-w-[420px] rounded-t-full rounded-b-xl border border-line bg-[#f3eee7] p-2 shadow-[0_12px_28px_rgba(82,68,54,0.12)] md:max-w-[480px] md:p-3">
             <img
               src={resolvePublicAssetUrl(photoUrl, import.meta.env.BASE_URL)}
               alt={childName}
+              fetchPriority="high"
+              loading="eager"
               className="aspect-[5/6] w-full rounded-t-full rounded-b-md object-cover object-top"
             />
           </div>

@@ -25,8 +25,11 @@ Open the URL Vite prints, including the `/oliviaRSVP/` path.
 Everything about the event (name, dates, times, venues, RSVP deadline, party size) lives in
 [`src/config/event.ts`](src/config/event.ts). The page title and link-preview text follow it too.
 
-To add the photo, copy it to `public/baby.jpg` and set `photoUrl: '/baby.jpg'`. A landscape or
-square photo under about 500 KB works best; it is cropped to a 6:5 frame from the center.
+To change the photo, add an optimized image to `public/` and set `photoUrl` to its
+path, such as `/baby.jpg`. Aim for under 500 KB while keeping sufficient image
+quality. The portrait is cropped to a 5:6 frame from the top. The configured
+photo is preloaded using the deployment base path; leave `photoUrl` empty to
+show the placeholder instead. The original image is retained as `public/baby.png`.
 
 ### Venue maps
 

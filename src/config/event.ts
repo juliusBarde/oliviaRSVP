@@ -2,7 +2,7 @@ import type { EventConfig } from '../types/event.ts'
 
 export const eventConfig: EventConfig = {
   childName: 'Olivia',
-  photoUrl: '/baby.png',
+  photoUrl: '/baby-optimized.jpg',
   eventName: 'Christening',
   date: '2027-03-14',
   ceremonyTime: '10:00 AM',
