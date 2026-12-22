@@ -8,7 +8,7 @@ export function EventDetails() {
   return (
     <section aria-labelledby="details-title" className="border-t border-line py-20 lg:py-28">
       <div className="container-page">
-        <div className="mx-auto max-w-xl text-center">
+        <div data-scroll-reveal className="mx-auto max-w-xl text-center">
           <h2 id="details-title" className="section-title">
             One special day.
           </h2>

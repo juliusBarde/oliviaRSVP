@@ -51,3 +51,39 @@
 @utility field {
   @apply min-h-12 w-full rounded-lg border border-field bg-card px-4 py-3 text-base hover:border-ink motion-safe:transition-colors;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes gentle-entrance {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-entrance {
+    animation: gentle-entrance 650ms ease-out both;
+  }
+
+  [data-scroll-reveal] {
+    transition: opacity 550ms ease-out, transform 550ms ease-out;
+  }
+
+  [data-scroll-reveal].reveal-pending {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .button-primary {
+    transition: background-color 200ms ease, transform 200ms ease;
+  }
+
+  .button-primary:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
+}

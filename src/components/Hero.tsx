@@ -11,7 +11,7 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="container-page grid py-12 text-center md:grid-cols-2 md:gap-x-8 md:py-20 md:text-left lg:gap-x-12 lg:py-24"
     >
-      <div className="md:col-start-1 md:row-start-1 md:self-end">
+      <div className="hero-entrance md:col-start-1 md:row-start-1 md:self-end">
         <p className="eyebrow">You’re warmly invited</p>
         <h1
           id="hero-title"
@@ -22,7 +22,7 @@ export function Hero() {
         </h1>
       </div>
 
-      <div className="mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
+      <div className="hero-entrance mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
         {photoUrl ? (
           <div className="mx-auto w-full max-w-[420px] rounded-t-full rounded-b-xl border border-line bg-[#f3eee7] p-2 shadow-[0_12px_28px_rgba(82,68,54,0.12)] md:max-w-[480px] md:p-3">
             <img

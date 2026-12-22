@@ -141,7 +141,7 @@ export function RSVPForm() {
     <section id="rsvp" aria-labelledby="rsvp-title" className="border-t border-line py-20 lg:py-28">
       <div className="container-page">
         <div className="mx-auto max-w-[500px]">
-          <div className="text-center">
+          <div data-scroll-reveal className="text-center">
             <h2 id="rsvp-title" className="section-title">
               Kindly RSVP.
             </h2>

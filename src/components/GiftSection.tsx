@@ -3,7 +3,7 @@ import { eventConfig } from '../config/event'
 export function GiftSection() {
   return (
     <section aria-labelledby="gifts-title" className="border-t border-line py-20 text-center lg:py-28">
-      <div className="container-page">
+      <div data-scroll-reveal className="container-page">
         <h2 id="gifts-title" className="section-title">
           Gifts &amp; wishes.
         </h2>
