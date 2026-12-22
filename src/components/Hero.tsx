@@ -24,11 +24,13 @@ export function Hero() {
 
       <div className="mt-8 md:col-start-2 md:row-span-2 md:row-start-1 md:mt-0 md:self-center">
         {photoUrl ? (
-          <img
-            src={resolvePublicAssetUrl(photoUrl, import.meta.env.BASE_URL)}
-            alt={childName}
-            className="aspect-[6/5] w-full rounded-[10px] object-cover"
-          />
+          <div className="mx-auto w-full max-w-[420px] rounded-t-full rounded-b-xl border border-line bg-[#f3eee7] p-2 shadow-[0_12px_28px_rgba(82,68,54,0.12)] md:max-w-[480px] md:p-3">
+            <img
+              src={resolvePublicAssetUrl(photoUrl, import.meta.env.BASE_URL)}
+              alt={childName}
+              className="aspect-[5/6] w-full rounded-t-full rounded-b-md object-cover object-top"
+            />
+          </div>
         ) : (
           <div className="flex aspect-[6/5] w-full flex-col items-center justify-center gap-3 rounded-[10px] border border-dashed border-field bg-card text-muted">
             <Icon className="size-10">
