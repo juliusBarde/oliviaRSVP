@@ -15,8 +15,8 @@ const initialValues: RsvpFormValues = {
 }
 
 const attendanceOptions: { value: Attendance; label: string }[] = [
-  { value: 'accept', label: 'Joyfully accept' },
-  { value: 'decline', label: 'Regretfully decline' },
+  { value: 'accept', label: "Yes, I'll be there!" },
+  { value: 'decline', label: "Sorry, I can't make it." },
 ]
 
 const guestOptions = Array.from({ length: eventConfig.maxGuests }, (_, index) => index + 1)

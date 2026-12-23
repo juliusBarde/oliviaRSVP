@@ -13,7 +13,7 @@ export function LocationCard({ label, venue, date, time }: LocationCardProps) {
   const embedUrl = venue.googleMapsEmbedUrl || maps?.embed
   const directionsUrl = maps?.directions || (venue.googleMapsUrl.startsWith('https://') ? venue.googleMapsUrl : undefined)
   const directionsClass =
-    'mt-8 flex min-h-12 w-full items-center justify-center rounded-lg border px-4 text-sm font-medium tracking-wide'
+    'mt-8 flex min-h-12 w-full items-center justify-center rounded-full border px-4 text-sm font-medium tracking-wide'
 
   return (
     <article className="flex flex-col overflow-hidden rounded-[10px] border border-line bg-card">
@@ -31,7 +31,7 @@ export function LocationCard({ label, venue, date, time }: LocationCardProps) {
       )}
       <div className="flex grow flex-col p-6 md:p-8">
         <p className="eyebrow">{label}</p>
-        <h3 className="mt-4 font-serif text-3xl leading-tight font-semibold break-words">{venue.name}</h3>
+        <h3 className="mt-4 font-serif text-3xl leading-tight font-medium break-words">{venue.name}</h3>
         <address className="mt-2 text-muted not-italic">{venue.address}</address>
 
         <dl className="mt-6 grow space-y-3 border-t border-line pt-6 text-sm">
@@ -52,7 +52,7 @@ export function LocationCard({ label, venue, date, time }: LocationCardProps) {
             href={directionsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${directionsClass} border-ink hover:bg-ink hover:text-white motion-safe:transition-colors`}
+            className={`${directionsClass} border-accent bg-mist text-accent hover:bg-accent hover:text-white motion-safe:transition-colors`}
           >
             Get directions
             <span className="sr-only">

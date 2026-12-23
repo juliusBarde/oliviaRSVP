@@ -9,7 +9,7 @@ export function Header() {
         </a>
         <a
           href="#rsvp"
-          className="flex min-h-11 items-center px-2 text-xs font-medium tracking-[0.22em] uppercase underline-offset-8 hover:underline"
+          className="flex min-h-11 items-center rounded-full border border-line bg-card px-5 text-xs font-medium tracking-[0.22em] text-accent uppercase hover:bg-mist motion-safe:transition-colors"
         >
           RSVP
         </a>

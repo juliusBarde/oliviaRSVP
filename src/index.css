@@ -1,14 +1,18 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-paper: #faf9f7;
+  --color-paper: #f5faf6;
   --color-card: #ffffff;
-  --color-ink: #252525;
-  /* Slightly darker than #777 to meet WCAG AA contrast on the paper background. */
-  --color-muted: #6f6f6f;
-  --color-line: #e7e5e1;
+  --color-ink: #20392e;
+  --color-forest: #172e24;
+  --color-accent: #317355;
+  --color-mist: #eaf5ee;
+  --color-mint: #dcefe3;
+  /* Keeps supporting copy readable on the green-white paper background. */
+  --color-muted: #52685c;
+  --color-line: #d8e6dc;
   /* Form control borders need more contrast than decorative borders. */
-  --color-field: #8c8983;
+  --color-field: #87988d;
   --color-error: #9f2f24;
 
   --font-serif: 'Cormorant Garamond Variable', Georgia, serif;
@@ -27,7 +31,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-ink);
+    outline: 2px solid var(--color-accent);
     outline-offset: 3px;
   }
 }
@@ -37,7 +41,7 @@
 }
 
 @utility eyebrow {
-  @apply text-xs font-medium tracking-[0.22em] text-muted uppercase;
+  @apply text-xs font-medium tracking-[0.22em] text-accent uppercase;
 }
 
 @utility section-title {
@@ -45,7 +49,7 @@
 }
 
 @utility button-primary {
-  @apply inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-lg border border-ink bg-ink px-8 text-center text-sm font-medium tracking-wide text-white hover:bg-[#444] motion-safe:transition-colors md:w-auto;
+  @apply inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-full border border-accent bg-accent px-8 text-center text-sm font-medium tracking-wide text-white hover:border-forest hover:bg-forest motion-safe:transition-colors md:w-auto;
 }
 
 @utility field {
